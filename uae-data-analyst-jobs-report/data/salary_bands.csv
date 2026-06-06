@@ -1,0 +1,6 @@
+level,experience_years,min_aed,max_aed,avg_aed,yoy_growth_pct
+Fresher / Junior,0-1,5000,10000,7500,18
+Junior Analyst,1-2,8000,14000,11000,15
+Mid-level Analyst,2-4,12000,20000,16000,12
+Senior Analyst,4-7,18000,30000,24000,10
+Lead / Manager,7+,25000,45000,35000,8

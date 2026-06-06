@@ -1,0 +1,18 @@
+skill,category,demand_pct_2024,demand_pct_2022,demand_pct_2020,salary_boost_pct,priority
+Python,Core,88,72,55,25,Critical
+SQL,Core,92,85,80,20,Critical
+Power BI,Visualization,78,60,40,22,Critical
+Excel,Core,70,78,85,5,High
+Pandas,Python Ecosystem,65,50,35,18,High
+Matplotlib,Python Ecosystem,48,38,25,12,High
+Azure / AWS,Cloud,55,38,20,30,High
+Git / GitHub,DevOps,42,30,18,10,Growing
+Machine Learning,AI,38,25,12,40,Growing
+Tableau,Visualization,35,40,45,15,Growing
+Altair,Python Ecosystem,22,12,5,10,Growing
+dbt,Data Engineering,28,10,2,35,Bonus
+Snowflake,Data Engineering,32,15,3,38,Bonus
+Apache Spark,Big Data,25,12,5,40,Bonus
+Airflow,Data Engineering,20,8,2,33,Bonus
+BigQuery,Cloud,30,15,5,32,Bonus
+Databricks,Big Data,22,8,1,42,Bonus

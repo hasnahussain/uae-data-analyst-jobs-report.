@@ -1,0 +1,41 @@
+year,job_title,company,sector,city,experience_required,min_salary_aed,max_salary_aed,avg_salary_aed,fresher_friendly,platform
+2020,Data Analyst,Careem,Ride-tech,Dubai,0-1,5000,8000,6500,Yes,LinkedIn
+2020,Data Analyst,Noon.com,E-commerce,Dubai,0-1,5000,7500,6200,Yes,LinkedIn
+2020,BI Developer,Emirates NBD,Banking,Dubai,1-2,8000,12000,10000,No,ENBD Careers
+2020,Data Scientist,Accenture UAE,Consulting,Dubai,2-4,12000,18000,15000,No,LinkedIn
+2021,Data Analyst,Property Finder,PropTech,Dubai,0-1,5500,8500,7000,Yes,Bayt
+2021,ML Engineer,G42,AI/Tech,Abu Dhabi,1-2,10000,16000,13000,Yes,G42 Careers
+2021,Data Analyst,Talabat,Food-tech,Dubai,0-1,6000,9000,7500,Yes,LinkedIn
+2021,BI Developer,ADNOC Digital,Energy,Abu Dhabi,1-2,9000,14000,11500,Partial,ADNOC Careers
+2021,Data Engineer,Etisalat,Telecom,Abu Dhabi,2-4,12000,18000,15000,No,e& Careers
+2022,Data Analyst,Dubizzle Group,Marketplace,Dubai,0-1,6000,9000,7500,Yes,LinkedIn
+2022,Data Scientist,G42,AI/Tech,Abu Dhabi,2-4,15000,22000,18500,No,G42 Careers
+2022,ML Engineer,Amazon AWS MENA,Cloud/Tech,Dubai,2-4,20000,30000,25000,No,Amazon Jobs
+2022,Data Analyst,PwC UAE,Consulting,Dubai,0-1,7000,10000,8500,Yes,PwC Careers
+2022,BI Developer,FAB,Banking,Abu Dhabi,1-2,9000,14000,11500,Partial,FAB Careers
+2022,Data Engineer,Careem,Ride-tech,Dubai,1-2,10000,15000,12500,Partial,LinkedIn
+2023,Data Analyst,Noon.com,E-commerce,Dubai,0-1,7000,10000,8500,Yes,LinkedIn
+2023,ML Engineer,G42,AI/Tech,Abu Dhabi,2-4,20000,30000,25000,No,G42 Careers
+2023,Data Scientist,Emirates NBD,Banking,Dubai,2-4,15000,22000,18500,No,ENBD Careers
+2023,Data Analyst,Talabat,Food-tech,Dubai,0-1,7000,10500,8750,Yes,LinkedIn
+2023,BI Developer,Careem,Ride-tech,Dubai,1-2,10000,15000,12500,Partial,LinkedIn
+2023,Data Engineer,ADNOC Digital,Energy,Abu Dhabi,2-4,14000,20000,17000,No,ADNOC Careers
+2023,Data Analyst,Property Finder,PropTech,Dubai,0-1,6500,10000,8000,Yes,Bayt
+2024,Data Analyst,G42,AI/Tech,Abu Dhabi,0-1,8000,12000,10000,Yes,G42 Careers
+2024,ML Engineer,Noon.com,E-commerce,Dubai,2-4,20000,28000,24000,No,LinkedIn
+2024,Data Scientist,PwC UAE,Consulting,Dubai,2-4,16000,24000,20000,No,PwC Careers
+2024,Data Analyst,Careem,Ride-tech,Dubai,0-1,8000,12000,10000,Yes,LinkedIn
+2024,BI Developer,FAB,Banking,Abu Dhabi,1-2,11000,16000,13500,Partial,FAB Careers
+2024,Data Engineer,Amazon AWS MENA,Cloud/Tech,Dubai,2-4,22000,35000,28500,No,Amazon Jobs
+2024,Data Analyst,Dubizzle Group,Marketplace,Dubai,0-1,7000,10000,8500,Yes,LinkedIn
+2025,Data Analyst,G42,AI/Tech,Abu Dhabi,0-1,9000,13000,11000,Yes,G42 Careers
+2025,ML Engineer,G42,AI/Tech,Abu Dhabi,2-4,25000,38000,31500,No,G42 Careers
+2025,Data Scientist,Amazon AWS MENA,Cloud/Tech,Dubai,2-4,22000,35000,28500,No,Amazon Jobs
+2025,BI Developer,ADNOC Digital,Energy,Abu Dhabi,1-2,13000,19000,16000,Partial,ADNOC Careers
+2025,Data Analyst,Noon.com,E-commerce,Dubai,0-1,8500,12500,10500,Yes,LinkedIn
+2025,Data Engineer,Etisalat,Telecom,Abu Dhabi,2-4,16000,24000,20000,No,e& Careers
+2026,Data Analyst,Careem,Ride-tech,Dubai,0-1,9000,13000,11000,Yes,LinkedIn
+2026,ML Engineer,Amazon AWS MENA,Cloud/Tech,Dubai,4-7,30000,45000,37500,No,Amazon Jobs
+2026,Data Scientist,G42,AI/Tech,Abu Dhabi,2-4,22000,32000,27000,No,G42 Careers
+2026,BI Developer,Noon.com,E-commerce,Dubai,1-2,12000,18000,15000,Partial,LinkedIn
+2026,Data Analyst,Talabat,Food-tech,Dubai,0-1,8500,12000,10250,Yes,LinkedIn
